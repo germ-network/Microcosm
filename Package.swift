@@ -17,21 +17,18 @@ let package = Package(
 	dependencies: [
 		.package(
 			url: "https://github.com/germ-network/AtprotoTypes.git",
-			// from: "0.11.0"
-			branch: "ci/repo-standard"
+			from: "0.13.0"
 		),
 		.package(
 			url: "https://github.com/germ-network/GermConvenience.git",
-			// 0.15.0 includes the Swift API naming updates.
+			// 0.15.0 includes the Swift API naming updates and
 			// GermConvenienceURLSession, where URLSession's HTTPFetcher
 			// conformance lives.
-			// from: "0.15.0"
-			branch: "add-always-responder-to-mockhttpfetcher"
+			from: "0.16.0"
 		),
 		.package(
 			url: "https://github.com/germ-network/AtprotoClient.git",
-			// from: "0.14.0"
-			branch: "adopt-oauth4swift-10"
+			from: "0.15.0"
 		),
 		.package(url: "https://github.com/apple/swift-http-types.git", from: "1.5.1"),
 	],

@@ -1,13 +1,13 @@
 {
-  "originHash" : "c34970213b51fe7d28ab395f4b38acca01191a6ccd68897c91b127d38d68a410",
+  "originHash" : "a60d5deafb11b6777c44765b0d805de82aafc49a11e333401c668ae95c069373",
   "pins" : [
     {
       "identity" : "atprotoclient",
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/germ-network/AtprotoClient.git",
       "state" : {
-        "branch" : "adopt-oauth4swift-10",
-        "revision" : "13aebba429281a83f479c946a60b67c159e95eb9"
+        "revision" : "bc49d294bdd527c4d3836a21ed99af48caf810c3",
+        "version" : "0.15.0"
       }
     },
     {
@@ -15,8 +15,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/germ-network/AtprotoTypes.git",
       "state" : {
-        "branch" : "ci/repo-standard",
-        "revision" : "c81a084f2e46d00e32fbe53e96fdab4bb797a825"
+        "revision" : "705a82d02e9595368eaefaba3a2421fe38acf202",
+        "version" : "0.13.0"
       }
     },
     {
@@ -24,8 +24,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/germ-network/GermConvenience.git",
       "state" : {
-        "branch" : "add-always-responder-to-mockhttpfetcher",
-        "revision" : "5f76ef80903dd0d5c804ffe9f48dd5427fced3cf"
+        "revision" : "c403d9aaeb0a95c41f72db58e7375c8d13627873",
+        "version" : "0.16.0"
       }
     },
     {
