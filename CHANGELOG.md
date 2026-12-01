@@ -1,5 +1,11 @@
 # @germ-network/microcosm
 
+## 0.6.0
+
+### Minor Changes
+
+- [#30](https://github.com/germ-network/Microcosm/pull/30) [`15576e0`](https://github.com/germ-network/Microcosm/commit/15576e0b8baecc30d175f11e49c1a860bbfa2317) Thanks [@ThisIsMissEm](https://github.com/ThisIsMissEm)! - Raise the iOS minimum to 18 to match AtprotoClient, raise the Swift tools floor to 6.3, and adopt the next AtprotoTypes, GermConvenience and AtprotoClient releases. Consumers still targeting iOS 16 or 17 need to raise their deployment target.
+
 ## 0.5.0
 
 ### Minor Changes
